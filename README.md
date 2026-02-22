@@ -1,4 +1,4 @@
-# Dungeon Drawer
+# Dungeon Drawers
 
 I was working on a roguelike dungeon crawler, and needed some algorithm to generate dungeons. I designed a few, and then made them visually output so that I could view the results. 
 
